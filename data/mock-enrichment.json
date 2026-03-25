@@ -1,0 +1,26 @@
+{
+  "acme-industrial.com": {
+    "companySize": "mid-market",
+    "industry": "Industrial Services",
+    "employeeEstimate": 180,
+    "region": "US",
+    "techStack": ["HubSpot", "Slack", "QuickBooks"],
+    "fitNotes": ["Sales-led growth motion", "Multiple inbound channels", "Manual CRM handoffs"]
+  },
+  "globex.co.uk": {
+    "companySize": "enterprise",
+    "industry": "Manufacturing",
+    "employeeEstimate": 950,
+    "region": "UK",
+    "techStack": ["Salesforce", "Zendesk", "SAP"],
+    "fitNotes": ["Cross-border lead routing", "Existing CRM maturity", "Large team approval needs"]
+  },
+  "promptattack.biz": {
+    "companySize": "small",
+    "industry": "Unknown",
+    "employeeEstimate": 12,
+    "region": "Unknown",
+    "techStack": ["Unknown"],
+    "fitNotes": ["Sparse firmographic signal", "High-risk message content"]
+  }
+}

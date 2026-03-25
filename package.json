@@ -1,0 +1,25 @@
+{
+  "name": "openclaw-lead-triage-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted OpenClaw lead triage and follow-up demo for a B2B company",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "demo": "node --import tsx src/demo/runDemo.ts",
+    "demo:alert": "node --import tsx src/demo/runAlertDemo.ts",
+    "start": "node --import tsx src/index.ts"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.3"
+  }
+}

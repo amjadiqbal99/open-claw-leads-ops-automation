@@ -1,0 +1,2 @@
+leadId,receivedAt,companyName,contactName,email,website,source,geography,message
+lead-alert-001,2026-03-25T10:00:00.000Z,Acme Industrial,Jordan Lee,jordan@acme-industrial.com,acme-industrial.com,webhook,US,"We need help automating inbound demo routing and want to move quickly. A call this week would be great."

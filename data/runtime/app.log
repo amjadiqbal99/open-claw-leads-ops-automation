@@ -1,0 +1,7 @@
+[2026-03-25T17:19:55.278Z] INFO Lead received {"leadId":"lead-alert-001","source":"webhook","email":"jordan@acme-industrial.com"}
+[2026-03-25T17:19:55.281Z] INFO CRM upsert completed {"leadId":"lead-alert-001","crmId":"crm-1"}
+[2026-03-25T17:19:55.281Z] WARN Retryable failure in email_send {"attempt":1,"attempts":3,"error":"Simulated email delivery failure"}
+[2026-03-25T17:19:55.533Z] WARN Retryable failure in email_send {"attempt":2,"attempts":3,"error":"Simulated email delivery failure"}
+[2026-03-25T17:19:56.034Z] WARN Retryable failure in email_send {"attempt":3,"attempts":3,"error":"Simulated email delivery failure"}
+[2026-03-25T17:19:56.035Z] ERROR Workflow failed {"leadId":"lead-alert-001","error":"Simulated email delivery failure"}
+[2026-03-25T17:19:56.036Z] INFO Lead processing completed {"leadId":"lead-alert-001","classification":"disqualified","emailSent":false,"approvalRequired":true,"errors":["Simulated email delivery failure"]}

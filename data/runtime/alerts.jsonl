@@ -1,0 +1,1 @@
+{"timestamp":"2026-03-25T17:19:56.035Z","channel":"email","message":"Lead triage workflow failed repeatedly","context":{"leadId":"lead-alert-001","notify":"ops@northstarrevops.demo","error":"Simulated email delivery failure"}}

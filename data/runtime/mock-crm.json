@@ -1,0 +1,16 @@
+{
+  "leads": [
+    {
+      "crmId": "crm-1",
+      "companyName": "Acme Industrial",
+      "contactName": "Jordan Lee",
+      "email": "jordan@acme-industrial.com",
+      "website": "acme-industrial.com",
+      "source": "webhook",
+      "score": 100,
+      "classification": "hot",
+      "lastMessage": "We need help automating inbound demo routing and want to move quickly. A call this week would be great.",
+      "updatedAt": "2026-03-25T17:19:55.281Z"
+    }
+  ]
+}

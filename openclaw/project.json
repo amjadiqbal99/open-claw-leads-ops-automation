@@ -1,0 +1,6 @@
+{
+  "name": "b2b-inbound-lead-triage",
+  "runtime": "self-hosted",
+  "entrypoint": "src/index.ts",
+  "description": "OpenClaw automation demo for inbound lead triage, CRM sync, and approval-gated outreach."
+}

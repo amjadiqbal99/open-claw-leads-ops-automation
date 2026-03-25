@@ -1,0 +1,33 @@
+name: inbound-lead-triage
+description: >
+  Watches inbound lead events, enriches and scores the lead, syncs CRM state,
+  drafts outreach, and sends only if approval and safety checks pass.
+trigger:
+  type: multi-source
+  sources:
+    - csv_import
+    - inbound_email
+    - webhook
+steps:
+  - id: normalize
+    run: node:src/index.ts
+  - id: enrich
+    tool: mock-enrichment
+  - id: score
+    skill: lead-risk-guard
+  - id: crm_sync
+    tool: mock-crm
+  - id: draft_outreach
+    skill: outreach-personalizer
+  - id: approval_gate
+    policy:
+      requires_manual_approval_when:
+        - prompt_injection_detected
+        - classification == disqualified
+        - autosend_disabled
+  - id: send_email
+    tool: mock-email
+    when: safe_to_send == true
+  - id: alert_on_failure
+    tool: mock-alerts
+    when: retries_exhausted == true
